@@ -8,7 +8,7 @@ export default function Footer() {
       { name: 'Sobre Nosotros', href: '#' },
       { name: 'Servicios', href: '#services' },
       { name: 'Catálogo', href: '#catalog' },
-      { name: 'Blog', href: '#' }
+      { name: 'Garantía', href: '#' }
     ],
     legal: [
       { name: 'Términos y Condiciones', href: '#' },
@@ -17,7 +17,7 @@ export default function Footer() {
     ],
     contacto: [
       { name: 'WhatsApp', href: 'https://wa.me/542634556989' },
-      { name: 'Email', href: 'mailto:info@opticaveoveo.com' },
+      { name: 'Email', href: 'mailto:op.veoveo@gmail.com' },
       { name: 'Instagram', href: 'https://instagram.com/optica_veo_veo' },
       { name: 'Facebook', href: 'https://facebook.com/opticaveoveo' }
     ]
@@ -31,16 +31,18 @@ export default function Footer() {
           {/* Brand */}
           <div className="lg:col-span-1">
             <div className="flex items-center space-x-2 mb-4">
-              <div className="w-10 h-10 bg-gold rounded-lg flex items-center justify-center">
-                <span className="text-olive-700 font-cormorant text-2xl font-bold">V</span>
-              </div>
+              {/* W Logo pequeño */}
+              <svg viewBox="0 0 100 100" className="w-10 h-10" fill="none">
+                <path d="M 20 30 L 28 70 L 35 45 L 40 70 L 50 40 L 60 70 L 65 45 L 72 70 L 80 30" 
+                      stroke="#B59A5C" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
               <div className="flex flex-col">
-                <span className="font-cormorant text-lg font-bold">VEO VEO</span>
-                <span className="text-xs text-gold font-semibold">Tu Óptica Móvil</span>
+                <span className="font-cormorant text-lg font-bold tracking-widest">VEO VEO</span>
+                <span className="text-xs text-gold font-semibold tracking-widest">ÓPTICA MÓVIL</span>
               </div>
             </div>
             <p className="text-ivory/70 font-inter text-sm leading-relaxed mt-4">
-              Ver bien es tener las mismas oportunidades. Cuidamos tu visión con los mejores productos y servicios.
+              Ver bien es tener las mismas oportunidades. Cuidamos tu visión con los mejores productos y servicios profesionales.
             </p>
           </div>
 
@@ -109,17 +111,17 @@ export default function Footer() {
         <div className="h-px bg-gradient-to-r from-transparent via-gold to-transparent mb-8"></div>
 
         {/* Bottom Footer */}
-        <div className="flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+        <div className="flex flex-col md:flex-row justify-between items-center text-center md:text-left gap-4">
           <p className="text-ivory/70 font-inter text-sm">
             © {currentYear} Óptica VEO VEO. Todos los derechos reservados.
           </p>
           
-          <div className="flex items-center gap-1 mt-4 md:mt-0 text-ivory/70 font-inter text-sm">
+          <div className="flex items-center gap-1 text-ivory/70 font-inter text-sm">
             Hecho con <Heart size={16} className="text-gold fill-gold" /> en Mendoza, Argentina
           </div>
 
           {/* Tech Stack */}
-          <div className="text-ivory/50 font-inter text-xs mt-4 md:mt-0">
+          <div className="text-ivory/50 font-inter text-xs">
             React + Vite + Tailwind CSS
           </div>
         </div>

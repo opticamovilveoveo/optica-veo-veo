@@ -5,25 +5,25 @@ export default function Services() {
     {
       icon: Eye,
       title: 'Lentes de Receta',
-      description: 'Graduación exacta con los mejores materiales. Diseños modernos y clásicos para todos los estilos.',
+      description: 'Graduación exacta con los mejores materiales. Diseños exclusivos y modernos para todos los estilos.',
       color: 'olive-700'
     },
     {
       icon: Sun,
       title: 'Lentes de Sol',
-      description: 'Protección UV 100% con diseños premium. Filtros polarizados para máxima comodidad visual.',
+      description: 'Protección UV 100% con diseños premium. Cristales polarizados para máxima comodidad visual.',
       color: 'gold'
     },
     {
       icon: Sparkles,
       title: 'Lentes de Contacto',
-      description: 'Variedad de marcas confiables. Asesoramiento personalizado para el mejor ajuste.',
+      description: 'Amplia variedad de marcas de calidad. Asesoramiento personalizado para el mejor ajuste y confort.',
       color: 'olive-700'
     },
     {
       icon: Zap,
-      title: 'Accesorios',
-      description: 'Estuches premium, soluciones, limpadores y más. Todo para cuidar tus lentes.',
+      title: 'Accesorios Premium',
+      description: 'Estuches exclusivos, soluciones especializadas y limpadores profesionales. Todo para cuidar tus lentes.',
       color: 'gold'
     }
   ]
@@ -37,7 +37,7 @@ export default function Services() {
             Nuestros Servicios
           </h2>
           <p className="text-lg text-olive-700/70 font-inter max-w-2xl mx-auto">
-            Ofrecemos una amplia variedad de productos y servicios para cuidar tu visión con los mejores estándares de calidad
+            Ofrecemos una amplia variedad de productos y servicios para cuidar tu visión con los mejores estándares de calidad y profesionalismo
           </p>
         </div>
 
@@ -83,7 +83,7 @@ export default function Services() {
           </h3>
           
           <p className="text-ivory/80 font-inter text-lg mb-8 max-w-2xl mx-auto relative z-10">
-            Nuestro equipo de expertos está listo para ayudarte a encontrar la solución perfecta para tu visión.
+            Nuestro equipo especializado está listo para ayudarte a encontrar la solución perfecta para tu visión.
           </p>
 
           <a

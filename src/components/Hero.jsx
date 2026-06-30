@@ -12,8 +12,8 @@ export default function Hero() {
           {/* Left Content */}
           <div className="animate-slideUp">
             <div className="inline-block mb-6">
-              <span className="px-4 py-2 bg-gold/10 text-gold font-inter font-semibold text-sm rounded-full">
-                ✨ Premium & Confiable
+              <span className="px-4 py-2 bg-gold/10 text-gold font-inter font-semibold text-sm rounded-full tracking-wide">
+                ✨ Tu Óptica Móvil de Confianza
               </span>
             </div>
 
@@ -23,12 +23,20 @@ export default function Hero() {
             </h1>
 
             <p className="text-lg md:text-xl text-olive-700/80 mb-8 font-inter leading-relaxed max-w-lg">
-              Bienvenido a <span className="font-semibold text-olive-700">Óptica VEO VEO</span>, tu óptica móvil de confianza en la Zona Este de Mendoza. Contamos con los mejores productos y profesionales para cuidar tu visión.
+              En <span className="font-semibold text-olive-700">Óptica VEO VEO</span> te ayudamos a encontrar los lentes ideales, con estilo, comodidad y confianza. Óptica y contactología profesional en la Zona Este de Mendoza.
             </p>
 
-            <p className="text-base text-gold font-semibold mb-8 font-inter">
-              📞 Atención 24 horas con cita previa
-            </p>
+            <div className="space-y-4 mb-8 text-sm text-olive-700/70 font-inter">
+              <p className="flex items-center gap-2">
+                <span className="text-gold font-bold">✓</span> Lentes de receta, sol y contacto
+              </p>
+              <p className="flex items-center gap-2">
+                <span className="text-gold font-bold">✓</span> Accesorios premium y asesoramiento
+              </p>
+              <p className="flex items-center gap-2">
+                <span className="text-gold font-bold">✓</span> Atención 24 horas con cita previa
+              </p>
+            </div>
 
             <div className="flex flex-col sm:flex-row gap-4">
               <a
@@ -65,31 +73,21 @@ export default function Hero() {
             </div>
           </div>
 
-          {/* Right - Image/Illustration */}
+          {/* Right - Logo grande */}
           <div className="relative h-96 md:h-full hidden md:flex items-center justify-center">
             <div className="relative w-full h-full">
               {/* Geometric shape background */}
               <div className="absolute inset-0 bg-gradient-to-br from-gold/20 to-olive-700/10 rounded-3xl transform rotate-6"></div>
               
-              {/* Main illustration area */}
+              {/* Main logo area */}
               <div className="absolute inset-4 bg-white rounded-2xl shadow-2xl flex items-center justify-center overflow-hidden">
                 <div className="relative w-full h-full flex items-center justify-center">
-                  {/* Glasses illustration */}
+                  {/* W Logo grande */}
                   <div className="relative">
-                    <svg className="w-48 h-48 text-olive-700" viewBox="0 0 200 120" fill="none">
-                      {/* Left frame */}
-                      <circle cx="50" cy="60" r="35" stroke="currentColor" strokeWidth="3" />
-                      {/* Right frame */}
-                      <circle cx="150" cy="60" r="35" stroke="currentColor" strokeWidth="3" />
-                      {/* Bridge */}
-                      <line x1="85" y1="60" x2="115" y2="60" stroke="currentColor" strokeWidth="3" />
-                      {/* Left temple */}
-                      <path d="M 15 70 Q 10 90 15 100" stroke="currentColor" strokeWidth="3" fill="none" />
-                      {/* Right temple */}
-                      <path d="M 185 70 Q 190 90 185 100" stroke="currentColor" strokeWidth="3" fill="none" />
-                      {/* Shine effects */}
-                      <circle cx="40" cy="50" r="8" fill="currentColor" opacity="0.3" />
-                      <circle cx="140" cy="50" r="8" fill="currentColor" opacity="0.3" />
+                    <svg viewBox="0 0 200 300" className="w-64 h-64 text-olive-700" fill="none">
+                      {/* W grande elegante */}
+                      <path d="M 40 80 L 60 220 L 85 120 L 100 220 L 115 100 L 130 220 L 155 120 L 160 80" 
+                            stroke="currentColor" strokeWidth="8" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
                     
                     <div className="absolute -top-8 -right-8 w-20 h-20 bg-gold/30 rounded-full blur-lg"></div>

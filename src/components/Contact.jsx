@@ -35,7 +35,7 @@ export default function Contact() {
     {
       icon: Phone,
       title: 'WhatsApp',
-      value: '+54 9 263 456 6989',
+      value: '+54 9 263 455 6989',
       action: 'https://wa.me/542634556989'
     },
     {
@@ -53,8 +53,8 @@ export default function Contact() {
     {
       icon: Mail,
       title: 'Email',
-      value: 'info@opticaveoveo.com',
-      action: 'mailto:info@opticaveoveo.com'
+      value: 'op.veoveo@gmail.com',
+      action: 'mailto:op.veoveo@gmail.com'
     }
   ]
 
@@ -71,7 +71,7 @@ export default function Contact() {
             Contactanos
           </h2>
           <p className="text-lg text-olive-700/70 font-inter max-w-2xl mx-auto">
-            Estamos aquí para resolver tus dudas y ofrecerte la mejor atención
+            Estamos aquí para resolver tus dudas y ofrecerte la mejor atención personalizada
           </p>
         </div>
 
@@ -106,13 +106,14 @@ export default function Contact() {
 
             {/* Social Media */}
             <div className="pt-6 border-t border-olive-700/10">
-              <h4 className="font-cormorant font-bold text-olive-700 mb-4">Seguinos</h4>
+              <h4 className="font-cormorant font-bold text-olive-700 mb-4">Síguenos en redes</h4>
               <div className="flex gap-4">
                 <a
                   href="https://instagram.com/optica_veo_veo"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-12 h-12 bg-olive-700 text-ivory rounded-lg flex items-center justify-center hover:bg-gold transition-colors font-semibold"
+                  title="Instagram"
                 >
                   📸
                 </a>
@@ -121,6 +122,7 @@ export default function Contact() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-12 h-12 bg-olive-700 text-ivory rounded-lg flex items-center justify-center hover:bg-gold transition-colors font-semibold"
+                  title="Facebook"
                 >
                   f
                 </a>
@@ -129,6 +131,7 @@ export default function Contact() {
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-12 h-12 bg-olive-700 text-ivory rounded-lg flex items-center justify-center hover:bg-gold transition-colors font-semibold"
+                  title="WhatsApp"
                 >
                   💬
                 </a>

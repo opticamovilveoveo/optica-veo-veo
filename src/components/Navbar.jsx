@@ -15,15 +15,17 @@ export default function Navbar() {
     <nav className="sticky top-0 z-50 bg-ivory/95 backdrop-blur-md border-b border-olive-700/10">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
-          {/* Logo */}
+          {/* Logo - W elegante */}
           <div className="flex-shrink-0">
-            <a href="#" className="flex items-center space-x-2">
-              <div className="w-10 h-10 bg-gradient-to-br from-olive-700 to-gold rounded-lg flex items-center justify-center">
-                <span className="text-ivory font-cormorant text-2xl font-bold">V</span>
-              </div>
+            <a href="#" className="flex items-center space-x-3">
+              {/* W Logo */}
+              <svg viewBox="0 0 100 100" className="w-12 h-12" fill="none">
+                <path d="M 20 30 L 28 70 L 35 45 L 40 70 L 50 40 L 60 70 L 65 45 L 72 70 L 80 30" 
+                      stroke="#B59A5C" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
               <div className="hidden sm:flex flex-col">
-                <span className="font-cormorant text-olive-700 font-bold text-lg">VEO VEO</span>
-                <span className="text-xs text-gold font-inter font-semibold">Tu Óptica Móvil</span>
+                <span className="font-cormorant text-olive-700 font-bold text-2xl tracking-widest">VEO VEO</span>
+                <span className="text-xs text-gold font-inter font-semibold tracking-widest">ÓPTICA MÓVIL</span>
               </div>
             </a>
           </div>
@@ -34,7 +36,7 @@ export default function Navbar() {
               <a
                 key={link.name}
                 href={link.href}
-                className="text-olive-700 hover:text-gold font-inter font-medium transition-colors"
+                className="text-olive-700 hover:text-gold font-inter font-medium transition-colors text-sm tracking-wide"
               >
                 {link.name}
               </a>
